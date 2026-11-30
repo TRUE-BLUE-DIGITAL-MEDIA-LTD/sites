@@ -9,7 +9,7 @@ npm run build    # static site in ./out
 
 Pages: Home (`/`), About (`/about`) and Contact (`/contact`). Any other address, including the old blog, shows the "page not found" page in `src/app/not-found.tsx`.
 
-Nav links, phone and email, both addresses, opening hours, the home page service cards and values, the team and the contact form's service list live in `src/lib/site.ts`. Images are in `public/images`.
+All text, images and lists are edited in the Oxyclick dashboard under **Site Content** (see the repo README). Their starting values are in `src/content/defaults.json`; images that ship with the site are in `public/images`.
 
 The contact form uses Netlify Forms and is declared in `public/__forms.html`. Enable Forms on the Netlify site and add an email notification so submissions reach the owner.
 

@@ -1,9 +1,12 @@
 import type { Metadata } from "next";
 import NewsList from "@/components/NewsList";
 import { Heading, Rule } from "@/components/SectionHeading";
+import { content } from "@/content";
 import { pageMetadata } from "@/lib/metadata";
 
-export const metadata: Metadata = pageMetadata("/News");
+const { news } = content;
+
+export const metadata: Metadata = pageMetadata("/News", news.seoTitle, news.seoDescription);
 
 export default function News() {
   return (
@@ -11,7 +14,7 @@ export default function News() {
       <section className="bg-white pb-[10px] pt-[30px] md:px-[30px] md:pb-[30px] md:pt-[50px]">
         <div className="mx-auto page-width px-[15px] md:px-0">
           <Heading align="left" className="mb-2">
-            News
+            {news.title}
           </Heading>
           <Rule align="left" />
         </div>

@@ -1,7 +1,11 @@
 "use client";
 
 import { useState } from "react";
+import Rich from "@/components/Rich";
+import { content } from "@/content";
 import { submitNetlifyForm } from "@/lib/netlify-form";
+
+const text = content.site.evaluation;
 
 type Status = "idle" | "sending" | "sent" | "error";
 
@@ -27,9 +31,7 @@ export default function EvaluationForm() {
   if (status === "sent") {
     return (
       <p role="status" className="animate-fade-in px-[15px] py-10 text-center text-lg text-slate">
-        Thank you for contacting us.
-        <br />
-        We will get back to you as soon as possible
+        <Rich text={text.sent} />
       </p>
     );
   }
@@ -52,8 +54,8 @@ export default function EvaluationForm() {
             name="first-name"
             type="text"
             required
-            placeholder="First Name"
-            aria-label="First Name"
+            placeholder={text.firstNamePlaceholder}
+            aria-label={text.firstNamePlaceholder}
             className={`${fieldClass} h-10`}
           />
         </div>
@@ -62,8 +64,8 @@ export default function EvaluationForm() {
             name="last-name"
             type="text"
             required
-            placeholder="Last Name"
-            aria-label="Last Name"
+            placeholder={text.lastNamePlaceholder}
+            aria-label={text.lastNamePlaceholder}
             className={`${fieldClass} h-10`}
           />
         </div>
@@ -74,8 +76,8 @@ export default function EvaluationForm() {
             required
             pattern="[0-9+\(\)\-.\s]+"
             title="Phone number"
-            placeholder="Phone"
-            aria-label="Phone"
+            placeholder={text.phonePlaceholder}
+            aria-label={text.phonePlaceholder}
             className={`${fieldClass} h-10`}
           />
         </div>
@@ -83,16 +85,16 @@ export default function EvaluationForm() {
           <input
             name="email"
             type="email"
-            placeholder="Email"
-            aria-label="Email"
+            placeholder={text.emailPlaceholder}
+            aria-label={text.emailPlaceholder}
             className={`${fieldClass} h-10`}
           />
         </div>
         <div className="mt-[10px] px-[15px] md:col-span-2">
           <textarea
             name="message"
-            placeholder="Message"
-            aria-label="Message"
+            placeholder={text.messagePlaceholder}
+            aria-label={text.messagePlaceholder}
             className={`${fieldClass} h-20 p-[10px] md:text-base`}
           />
         </div>
@@ -103,13 +105,11 @@ export default function EvaluationForm() {
         disabled={status === "sending"}
         className="mx-auto mt-5 block h-[50px] w-[273px] max-w-full border-2 border-brand text-base text-brand transition-colors duration-200 hover:border-transparent hover:bg-brand hover:text-white disabled:opacity-60 mb-5 md:h-[51px] md:w-[280px]"
       >
-        {status === "sending" ? "SENDING…" : "SUBMIT"}
+        {status === "sending" ? text.sending : text.button}
       </button>
       {status === "error" && (
         <p role="alert" className="mt-4 text-center text-sm text-[#b00020]">
-          Oops, there was an error sending your message.
-          <br />
-          Please try again later
+          <Rich text={text.error} />
         </p>
       )}
     </form>

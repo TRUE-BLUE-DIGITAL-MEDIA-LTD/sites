@@ -7,9 +7,9 @@ import { servicePages } from "@/content/pages";
 import { posts } from "@/content/posts";
 import { pageMetadata } from "@/lib/metadata";
 
-// One route serves both kinds of top-level page that come from data files:
-// the practice-area pages (src/content/pages.ts) and the news posts
-// (src/content/posts.ts). The addresses match the original site.
+// One route serves both kinds of top-level page that come from the editable
+// content: the practice-area pages and the news posts. A page or post added
+// in the dashboard gets its address here on the next build.
 export const dynamicParams = false;
 
 export function generateStaticParams() {

@@ -5,7 +5,14 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import SocialIcon from "@/components/SocialIcon";
-import { navLinks, site, social } from "@/lib/site";
+import { content } from "@/content";
+import { socialIcons } from "@/lib/site";
+
+const { site } = content;
+const navLinks = site.nav;
+const social = socialIcons
+  .map((icon) => ({ ...icon, href: site.social[icon.name] }))
+  .filter((item) => item.href);
 
 export default function Header() {
   const pathname = usePathname();
@@ -72,8 +79,8 @@ export default function Header() {
           className={`shrink-0 max-md:mt-[7px] ${open ? "max-md:invisible" : ""}`}
         >
           <Image
-            src="/images/logo.png"
-            alt="Top Dollar"
+            src={site.logo}
+            alt={site.logoAlt}
             width={876}
             height={180}
             priority
@@ -112,7 +119,7 @@ export default function Header() {
           rel="noopener noreferrer"
           className="hidden h-[47px] w-[155px] shrink-0 items-center justify-center rounded-full border-2 border-white bg-black font-poppins text-base text-white transition-colors duration-200 hover:border-brand lg:flex"
         >
-          Member Login
+          {site.memberLogin}
         </a>
 
         <button
@@ -156,7 +163,7 @@ export default function Header() {
       >
         <div className="border-b border-white/5 p-5">
           <Image
-            src="/images/emblem.png"
+            src={site.menuEmblem}
             alt=""
             width={500}
             height={499}
@@ -190,12 +197,12 @@ export default function Header() {
             rel="noopener noreferrer"
             className="mt-[219px] flex h-12 w-[196px] items-center justify-center rounded-full border-2 border-brand font-poppins text-base text-white"
           >
-            Member Login
+            {site.memberLogin}
           </a>
         </nav>
         <div className="border-t border-white/5 px-5 pb-[25px]">
           <p className="font-poppins text-[22px] font-semibold leading-[1.5] text-white">
-            Follow us
+            {site.followUsTitle}
           </p>
           <ul className="mt-[2px] flex gap-[15px]">
             {social.map((item) => (
@@ -245,7 +252,7 @@ export default function Header() {
             onClick={close}
             className="flex h-[50px] w-[200px] items-center justify-center rounded-full border-2 border-black font-poppins text-base text-black transition-colors duration-200 hover:border-brand"
           >
-            Contact us
+            {site.tabletContactButton}
           </Link>
         </nav>
       </div>

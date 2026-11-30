@@ -6,7 +6,10 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Chevron, LinkedinIcon, MailIcon, PhoneIcon } from "@/components/Icons";
 import MobileMenu from "@/components/MobileMenu";
-import { navLinks, overlayHeaderPaths, site, type NavLink } from "@/lib/site";
+import { content } from "@/content";
+import { navLinks, overlayHeaderPaths, type NavLink } from "@/lib/site";
+
+const { site } = content;
 
 // The address as the site writes it: no trailing slash, and with the site's own
 // capital letters even if the visitor arrived at "/litigation".
@@ -47,7 +50,7 @@ export default function Header() {
     link.href === pathname || (link.children?.some(isCurrent) ?? false);
 
   const background = scrolled ? "bg-white" : overlay ? "bg-transparent" : "bg-ink";
-  const logo = scrolled ? "/images/logo-black.png" : "/images/logo-white.png";
+  const logo = scrolled ? site.logoDark : site.logoLight;
 
   return (
     <>
@@ -64,7 +67,7 @@ export default function Header() {
               <div className="mx-auto flex h-7 page-width items-start justify-between">
                 <div className="flex text-white">
                   <a
-                    href={site.linkedin}
+                    href={site.linkedinUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="linkedin"
@@ -81,7 +84,7 @@ export default function Header() {
                   </a>
                 </div>
                 <p className="pt-[2px] text-base text-white">
-                  <strong className="font-bold">Call Us</strong> {site.phone}
+                  <strong className="font-bold">{site.header.callUs}</strong> {site.phone}
                 </p>
               </div>
             </div>
@@ -96,7 +99,7 @@ export default function Header() {
               >
                 <Image
                   src={logo}
-                  alt="Whitecroft"
+                  alt={site.name}
                   width={500}
                   height={500}
                   priority
@@ -162,7 +165,7 @@ export default function Header() {
           <Link href="/" aria-label="Whitecroft home">
             <Image
               src={logo}
-              alt="Whitecroft"
+              alt={site.name}
               width={500}
               height={500}
               priority
@@ -186,7 +189,7 @@ export default function Header() {
                 : "border-white text-white hover:bg-white hover:text-brand"
             }`}
           >
-            Contact us
+            {site.header.contactButton}
           </Link>
         </div>
       </header>

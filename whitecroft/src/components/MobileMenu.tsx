@@ -3,7 +3,10 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Chevron, MailIcon, WhatsappIcon } from "@/components/Icons";
-import { navLinks, site } from "@/lib/site";
+import { content } from "@/content";
+import { navLinks } from "@/lib/site";
+
+const { site } = content;
 
 type Props = {
   open: boolean;
@@ -107,7 +110,7 @@ export default function MobileMenu({ open, pathname, onClose, onEscape }: Props)
             onClick={onClose}
             className="mb-[10px] mt-[15px] flex h-[52px] items-center justify-center border-2 border-brand tracking-normal text-brand transition-colors duration-200 hover:bg-brand hover:text-white"
           >
-            Contact
+            {site.header.mobileMenuContactButton}
           </Link>
         </nav>
 
@@ -120,7 +123,7 @@ export default function MobileMenu({ open, pathname, onClose, onEscape }: Props)
             <MailIcon className="h-[17px] w-[17px]" />
           </a>
           <a
-            href={site.whatsapp}
+            href={site.whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
             aria-label="whatsapp"

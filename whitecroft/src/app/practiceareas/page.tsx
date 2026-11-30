@@ -1,37 +1,33 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageBanner from "@/components/PageBanner";
+import Rich from "@/components/Rich";
 import { Heading, Rule } from "@/components/SectionHeading";
-import { practiceAreas } from "@/lib/site";
+import { content } from "@/content";
 import { pageMetadata } from "@/lib/metadata";
 
-const title = "Whitecroft Legal Services - Expert Legal Advice";
-const description =
-  "Whitecroft offers expert legal services in litigation, employment, and corporate law. Contact us for high-quality legal advice and solutions.";
+const page = content.practiceAreas;
 
-export const metadata: Metadata = pageMetadata("/practiceareas", title, description);
+export const metadata: Metadata = pageMetadata("/practiceareas", page.seoTitle, page.seoDescription);
 
 export default function PracticeAreas() {
   return (
     <>
-      <PageBanner image="/images/banner-practice-areas.jpg" position="top" />
+      <PageBanner image={page.banner} position="top" />
 
       <section className="py-[50px] md:px-10 md:pb-[30px] md:pt-20">
         <div className="mx-auto page-width px-[15px] md:px-[30px]">
-          <Heading className="mb-2 md:mt-2">Practice Areas</Heading>
+          <Heading className="mb-2 md:mt-2">{page.title}</Heading>
           <Rule />
           <p className="mb-2 mt-2 py-[2px] text-center text-[15px] font-light md:text-lg">
-            In each area of service that we offer, we promise that you will receive the very
-            best legal treatment in the industry. If the area of expertise you require isn’t
-            covered below, let us know via the contact form below and we’ll do our best to
-            refer you onwards.
+            <Rich text={page.intro} />
           </p>
         </div>
       </section>
 
       <section className="py-[15px] md:px-10 md:py-[30px]">
         <ul className="mx-auto page-width px-[15px] md:px-0">
-          {practiceAreas.map((area) => (
+          {page.areas.map((area) => (
             <li
               key={area.title}
               className="mb-[10px] border-b border-[#c0c0c0] last:border-b-0 md:my-5 md:pb-5"

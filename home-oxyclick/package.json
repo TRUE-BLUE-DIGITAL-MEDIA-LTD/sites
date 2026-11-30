@@ -3,7 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "predev": "node scripts/content.mjs",
     "dev": "next dev",
+    "prebuild": "node scripts/content.mjs",
     "build": "next build",
     "postbuild": "node scripts/flatten-segments.mjs",
     "start": "next start",
@@ -15,6 +17,7 @@
     "react-dom": "19.3.0"
   },
   "devDependencies": {
+    "@netlify/blobs": "^11.1.12",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
     "@types/react": "^19",

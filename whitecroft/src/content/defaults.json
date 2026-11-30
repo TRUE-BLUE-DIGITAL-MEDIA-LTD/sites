@@ -1,0 +1,241 @@
+{
+  "site": {
+    "name": "Whitecroft",
+    "seoTitle": "Whitecroft Business Legal Services | Business related legal help in Thailand",
+    "seoDescription": "Whitecroft Legal Services can help with Company, VAT Registration, Visa and Work Permit Applications as well as advice resolving business disputes.",
+    "logoLight": "/images/logo-white.png",
+    "logoDark": "/images/logo-black.png",
+    "phone": "+66-822-355-977",
+    "phoneHref": "tel:0822-355-977",
+    "email": "tidarat@whitecroft.co.th",
+    "linkedinUrl": "https://www.linkedin.com/company/whitecroft-co-ltd",
+    "whatsappUrl": "https://wa.me/66822355977",
+    "nav": [
+      { "label": "Home", "href": "/", "parentHref": "" },
+      { "label": "Practice Areas", "href": "/practiceareas", "parentHref": "" },
+      { "label": "Corporate", "href": "/corporate", "parentHref": "/practiceareas" },
+      { "label": "Litigation", "href": "/Litigation", "parentHref": "/practiceareas" },
+      { "label": "Employment", "href": "/employment", "parentHref": "/practiceareas" },
+      { "label": "Notary Service", "href": "/notary", "parentHref": "/practiceareas" },
+      { "label": "Document Library", "href": "/legal-document-library", "parentHref": "/practiceareas" },
+      { "label": "About", "href": "/about", "parentHref": "" },
+      { "label": "Our Team", "href": "/our-team", "parentHref": "/about" },
+      { "label": "Contact", "href": "/contact", "parentHref": "" }
+    ],
+    "header": {
+      "callUs": "Call Us",
+      "contactButton": "Contact us",
+      "mobileMenuContactButton": "Contact"
+    },
+    "evaluation": {
+      "title": "Free Evaluation",
+      "text": "Contact us for a free evaluation of your legal query. We will arrange a discovery call at a suitable time to discuss how best to proceed.",
+      "firstNamePlaceholder": "First Name",
+      "lastNamePlaceholder": "Last Name",
+      "phonePlaceholder": "Phone",
+      "emailPlaceholder": "Email",
+      "messagePlaceholder": "Message",
+      "button": "SUBMIT",
+      "sending": "SENDING…",
+      "sent": "Thank you for contacting us.\nWe will get back to you as soon as possible",
+      "error": "Oops, there was an error sending your message.\nPlease try again later"
+    },
+    "footer": {
+      "contactTitle": "Contact info",
+      "address": "282 Moo 5,\nMukdahan, 40000",
+      "followTitle": "Follow Us"
+    }
+  },
+  "home": {
+    "seoTitle": "Whitecroft: Business Legal Services",
+    "seoDescription": "Whitecroft - Your trusted partner for business legal advice and support. Expertise in litigation, employment, and corporate law. Stay updated with latest legal news. Contact us now.",
+    "hero": {
+      "background": "/images/hero.jpg",
+      "title": "Business Legal Advisory",
+      "subtitle": "Legal advice for all business needs",
+      "button": "Contact"
+    },
+    "welcome": {
+      "title": "Welcome To Whitecroft",
+      "text": "At Whitecroft, our priority is your business. We have represented individuals in diverse legal areas. We represent each business individually and invest our very best minds in every case we take on. Your legal success is our number one priority."
+    },
+    "practiceAreasTitle": "Practice Areas",
+    "highlights": {
+      "background": "/images/stats-bg.jpg",
+      "items": [
+        { "title": "Qualified Experts", "text": "Our Experts on hand to help" },
+        { "title": "Satisfied Clients", "text": "We strive to give our clients the best service" },
+        { "title": "Litigation Support", "text": "We can help with your disputes" }
+      ]
+    },
+    "testimonials": {
+      "background": "/images/testimonials-bg.jpg",
+      "items": [
+        {
+          "quote": "“Whitecroft has been there for all of my legal research and writings. Tidarat is both pragmatic and very intelligent, and takes every case very seriously.\"",
+          "author": "Jiraporn"
+        },
+        {
+          "quote": "\"I want to say thank you for all of your support. I could not have handled this alone, and am very grateful that everything was done so quickly and professionally.\"",
+          "author": "Benjaporn"
+        }
+      ]
+    }
+  },
+  "practiceAreas": {
+    "seoTitle": "Whitecroft Legal Services - Expert Legal Advice",
+    "seoDescription": "Whitecroft offers expert legal services in litigation, employment, and corporate law. Contact us for high-quality legal advice and solutions.",
+    "banner": "/images/banner-practice-areas.jpg",
+    "title": "Practice Areas",
+    "intro": "In each area of service that we offer, we promise that you will receive the very best legal treatment in the industry. If the area of expertise you require isn’t covered below, let us know via the contact form below and we’ll do our best to refer you onwards.",
+    "areas": [
+      {
+        "title": "Litigation",
+        "href": "/Litigation",
+        "image": "/images/litigation.jpg",
+        "teaser": "Business disputes are part of every business. We help you protect your best interests.",
+        "summary": "We apply forward-thinking ideas and solutions to the most challenging legal issues you face, and approach each case with passion and commitment."
+      },
+      {
+        "title": "Employment",
+        "href": "/employment",
+        "image": "/images/employment.jpg",
+        "teaser": "We provide employers with practical and strategic advice and guidance.",
+        "summary": "Employers receive the practical and strategic advice they need to enable them to make sound decisions that are consistent with applicable labor laws."
+      },
+      {
+        "title": "Corporate",
+        "href": "/corporate",
+        "image": "/images/corporate.jpg",
+        "teaser": "We help create business entities, such as corporations, partnerships and joint ventures.",
+        "summary": "We represent both foreign and domestic companies to ensure the legal passage of goods, services, capital and more across borders."
+      }
+    ],
+    "pages": [
+      {
+        "slug": "corporate",
+        "title": "Corporate",
+        "banner": "/images/banner-corporate.jpg",
+        "body": "We help create business entities, such as corporations, partnerships and joint ventures. We also represent both foreign and domestic companies to ensure the legal passage of goods, services, capital and more across borders. Our clients include multinational companies as well as small businesses. \n\nComplete the form below, and one of our legal team will get in touch.\n\n"
+      },
+      {
+        "slug": "Litigation",
+        "title": "Litigation",
+        "banner": "/images/litigation.jpg",
+        "body": "We apply forward-thinking ideas and solutions to the most challenging legal issues you face, and approach each case with passion and commitment. From the first steps of the litigation process and right through to the end, we’ll handle everything you need to be in your best shape at trial. We know how complicated litigation can be. From pleadings, affidavits, examinations, motions, mediation, undertakings, refusals, pretrial, and finally, trial.\n\nComplete the form below and one of our legal team will be in touch.\n\n"
+      },
+      {
+        "slug": "employment",
+        "title": "Employment",
+        "banner": "/images/banner-employment.jpg",
+        "body": "We provide both public and private sector employers with practical and strategic advice and guidance to assist in making sound decisions that are consistent with applicable labor laws and best practices. As experts in traditional employment law services and specialize in human rights, pay equity, and occupational safety law.\n\nComplete the form below and one of our legal team will be in touch.\n"
+      },
+      {
+        "slug": "notary",
+        "title": "Notary Service",
+        "banner": "/images/banner-employment.jpg",
+        "body": "Our Thai notary service offers professional and reliable notarial services to meet your legal needs in Thailand. \n\nOur certified notaries are equipped to handle a wide range of documents, including affidavits, power of attorney, contracts, and property transactions. \n\nWe ensure all documents are authenticated and notarized in accordance with Thai law, providing you with peace of mind and legal assurance. Whether you are a business professional, expatriate, or local resident, our dedicated team is here to assist you with prompt and efficient notary services. \n\nTrust us for all your notarization needs in Thailand.\n\n"
+      }
+    ]
+  },
+  "documentLibrary": {
+    "seoTitle": "",
+    "seoDescription": "",
+    "banner": "/images/banner-employment.jpg",
+    "title": "Document Library",
+    "intro": "Our document library is free for download. We try to keep the library up to date and in line with current laws and regulations. Feel free to use the documents and adapt as necessary to suit your needs.",
+    "adviceBeforeLink": "We always recommend obtaining legal advice before entering into any contractual agreements. Feel free to sign up to our Newsletter",
+    "adviceLinkLabel": "here",
+    "adviceLinkHref": "/News",
+    "adviceAfterLink": "to get the most up to date legal news applicable to your business needs.",
+    "documents": [
+      {
+        "title": "Debt Repayment Agreement",
+        "files": [
+          {
+            "label": "Debt Repayment Agreement (Thai)  .doc",
+            "href": "/files/Debt-Repayment-Agreement.doc"
+          },
+          {
+            "label": "Debt Repayment Agreement (Thai)  .pdf",
+            "href": "/files/Debt-Repayment-Agreement.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  "about": {
+    "seoTitle": "",
+    "seoDescription": "",
+    "banner": "/images/banner-about.jpg",
+    "title": "Document Library",
+    "intro": "Our document library is free for download. We try to keep the library up to date and in line with current laws and regulations. Feel free to use the documents and adapt as necessary to suit your needs.",
+    "adviceBeforeLink": "We always recommend obtaining legal advice before entering into any contractual agreements. Feel free to sign up to our Newsletter",
+    "adviceLinkLabel": "here",
+    "adviceLinkHref": "/News",
+    "adviceAfterLink": "to get the most up to date legal news applicable to your business needs."
+  },
+  "team": {
+    "seoTitle": "Whitecroft Legal Services | Our Dedicated Legal Team",
+    "seoDescription": "Meet our dedicated legal team at Whitecroft. Learn more about Tidarat Polyiam, our experienced commercial lawyer.",
+    "title": "Our Legal Team",
+    "intro": "The members of our legal team are highly trained and experienced. Each and every one of them is completely dedicated to your case.",
+    "members": [
+      {
+        "name": "Tidarat Polyiam",
+        "role": "Commercial Lawyer",
+        "image": "/images/team-tidarat.jpg"
+      }
+    ]
+  },
+  "contact": {
+    "seoTitle": "Contact Whitecroft - Legal Services",
+    "seoDescription": "Contact Whitecroft for legal services. Call +66-0822-355-977 or visit our office. By appointment only. Email tidarat@whitecroft.co.th",
+    "findUsButton": "Find Us",
+    "title": "Contact",
+    "phoneLabel": "Phone",
+    "phone": "+66-0822-355-977",
+    "addressLabel": "Address",
+    "address": "Moo 8, Muang,\nMukdahan, 40000",
+    "addressNote": "By Appointment Only",
+    "emailLabel": "Email"
+  },
+  "news": {
+    "seoTitle": "",
+    "seoDescription": "",
+    "title": "News",
+    "searchPlaceholder": "Search The Blog",
+    "noResults": "No posts found for",
+    "byline": "By",
+    "continueReading": "Continue reading",
+    "olderPost": "Older Post",
+    "newerPost": "Newer Post",
+    "shareButton": "Share",
+    "posts": [
+      {
+        "slug": "wills-estates-latest-updates",
+        "title": "Wills & Estates - Latest Updates",
+        "author": "Suntiparp Plienchote",
+        "date": "March 12, 2019",
+        "image": "/images/post-wills-estates.jpg",
+        "excerpt": "No one really wants to talk about their last will and testament, but this is one legal issue you don’t want to leave unattended. After all, it could lead to a major rift in your family, one which you are not around to mend. The importance of having a very clear will and testament takes on even greater magnitude if you have children from more than one marriage, if you have adopted children, and if you don’t have any children at all. Getting expert advice can save your loved ones heartache and grief at a time when they really need to focus on grieving and recovery.",
+        "body": [
+          "No one really wants to talk about their last will and testament, but this is one legal issue you don’t want to leave unattended. After all, it could lead to a major rift in your family, one which you are not around to mend.",
+          "The importance of having a very clear will and testament takes on even greater magnitude if you have children from more than one marriage, if you have adopted children, and if you don’t have any children at all. Getting expert advice can save your loved ones heartache and grief at a time when they really need to focus on grieving and recovery."
+        ]
+      },
+      {
+        "slug": "no-the-internet-is-not-your-best-source-of-legal-advice",
+        "title": "No, the Internet Is Not Your Best Source Of Legal Advice",
+        "author": "Suntiparp Plienchote",
+        "date": "March 11, 2019",
+        "image": "/images/post-legal-advice.png",
+        "excerpt": "An increasing number of people are turning to the internet for all sorts of advice. Fashion advice. Medical advice. Marriage advice. Here are Premium Law, we certainly won’t dissuade you from getting fashion advice online, but we strongly recommend that you don’t turn to Google for legal advice. Because it could end up costing you a whole lot more than you expected.",
+        "body": [
+          "An increasing number of people are turning to the internet for all sorts of advice. Fashion advice. Medical advice. Marriage advice.",
+          "Here are Premium Law, we certainly won’t dissuade you from getting fashion advice online, but we strongly recommend that you don’t turn to Google for legal advice. Because it could end up costing you a whole lot more than you expected."
+        ]
+      }
+    ]
+  }
+}

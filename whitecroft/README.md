@@ -7,7 +7,7 @@ npm run dev      # http://localhost:3000
 npm run build    # static site in ./out
 ```
 
-Contact details, nav links, practice areas, testimonials and the document list live in `src/lib/site.ts`. The practice-area pages (Corporate, Litigation, Employment, Notary Service) are in `src/content/pages.ts` and the news posts in `src/content/posts.ts`; adding an entry to either file adds a page. Images are in `public/images` and the downloadable documents in `public/files`.
+All text, images and lists are edited in the Oxyclick dashboard under **Site Content** (see the repo README). Their starting values are in `src/content/defaults.json`; images that ship with the site are in `public/images`. Adding a practice area or a news post there adds its page on the next build. Downloadable documents are in `public/files`.
 
 Page addresses match the original site, including the capital letters in `/Litigation` and `/News`.
 

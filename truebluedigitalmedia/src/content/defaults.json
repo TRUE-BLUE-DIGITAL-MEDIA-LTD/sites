@@ -1,0 +1,145 @@
+{
+  "site": {
+    "name": "True Blue Digital Media",
+    "legalName": "True Blue Digital Media Ltd",
+    "logo": "/images/logo.png",
+    "shareImage": "/images/og-image.png",
+    "phone": "(+44) 7946-146-835",
+    "phoneHref": "tel:+447946146835",
+    "email": "hello@truebluedigitalmedia.com",
+    "nav": [
+      { "label": "Home", "href": "/" },
+      { "label": "About", "href": "/about" },
+      { "label": "Contact", "href": "/contact" }
+    ],
+    "contactButton": "Contact us",
+    "footerAddress": [
+      "Henge Barn",
+      "Pury Hill Business Park",
+      "Alderton Road",
+      "Towcester",
+      "NN12 7LS"
+    ]
+  },
+  "home": {
+    "seoTitle": "Home",
+    "hero": {
+      "image": "/images/hero.jpg",
+      "title": "*A* marketing agency with a commitment to providing the best campaign management tools and strategy advice to improve your ROI",
+      "button": "Join Now"
+    },
+    "introLeft": "True Blue Digital Media have provided campaign optimisation services to a number of satisfied clients over the years, from international companies to absolute start-ups.",
+    "introRight": "True Blue Digital Media has a wide range of experience in providing the tools you need to grow your ROI. Our consultants can work with you closely to achieve this.",
+    "services": [
+      {
+        "title": "Amazing Optimisations",
+        "text": "Advanced Testing; GEO Targeting; Device Redirecting; Layout Testing; Design Testing; Our A/B testing is a continuous part of our service to partners. Because our technologies are paid on results services so it is in our best interest to keep improving conversion and moving with the changing tides of traffic and user behavior.",
+        "image": "/images/service-optimisations.jpg"
+      },
+      {
+        "title": "Global optimisations",
+        "text": "We pay special attention to all traffic GEO’s. When a new GEO pops up on our radar that we are currently not monetizing we aim to fix it. This means the odd few clicks you receive from “junk” GEO’s don’t go to waste.",
+        "image": "/images/service-global.jpg"
+      },
+      {
+        "title": "Key Communication",
+        "text": "If we notice an optimization we can recommend we will let you know ASAP. We won’t hang around for the usual weekly/monthly “hey, how're your campaigns going” on Skype a lot of networks are guilty of. We will be available by whatever medium you prefer whether it’s Skype, WhatsApp, Telephone, Email or even smoke signal.",
+        "image": "/images/service-communication.jpg"
+      },
+      {
+        "title": "Reporting Analytics",
+        "text": "Our platform generates accurate, meaningful reports that will allow you to refine your campaigns. Your publisher manager will also keep a close eye on them and will normally be in contact with recommendations regularly. We can help you choose which campaigns to A/B test with other advertisers and even create you a smartlink based on reports.",
+        "image": "/images/service-analytics.jpg"
+      }
+    ],
+    "values": {
+      "image": "/images/values.jpg",
+      "imageDescription": "Smiling designer at her desk",
+      "title": "True Blue's values",
+      "text": "Here at True Blue, we tailor our services to the unique needs of each of our clients. We work as part of your team, understanding your needs and what matters to you. Our objective is to make the performance of your Ads our job, so you can focus on running your business without a worry.",
+      "items": [
+        "Accuracy",
+        "Expertise",
+        "Confidentiality",
+        "Experience",
+        "Trust",
+        "Professional"
+      ],
+      "button": "Talk to us now"
+    }
+  },
+  "about": {
+    "seoTitle": "About",
+    "bannerTitle": "TBDM",
+    "bannerTagline": "Making Ads work!",
+    "introTitle": "A little bit about us",
+    "introParagraphs": [
+      "True Blue Digital Media Ltd was formed in 2015 by traffic and marketing enthusiasts with a passion to provide support and guidance to those looking to improve their ROI on marketing campaigns. Our team has over 20 years of experience to assist with your needs and get you a much better return on your Ads.",
+      "We are also evolving and adding cool new features to our panel enabling even a novice to digital marketing hit the ground running! We're here to make your Ads sky rocket!"
+    ],
+    "partners": {
+      "image": "/images/about-partners.jpg",
+      "imageDescription": "Tablet showing campaign statistics",
+      "title": "Our partners choose us for trust, service and accuracy",
+      "text": "At True Blue Digital Media we provide a comprehensive list of services to assist you in every aspect of growing your Ad ROI. Whether it's analytical reports, marketing strategy or helping with setting up your new campaigns from scratch, we'll be with you every step of the way!",
+      "button": "Join us"
+    },
+    "team": {
+      "title": "Meet the team",
+      "text": "The True Blue Digital Media team is here to help you with any questions or concerns. Learn more about the amazing tools available to you within your panel, and help you ensure your ROI is improving.",
+      "members": [
+        {
+          "name": "Will",
+          "bio": "As Director of True Blue Digital Media Will has been responsible for guiding CPA networks to success with a focus on improving ROI for partners.",
+          "image": "/images/team-will.jpg"
+        },
+        {
+          "name": "Oleg",
+          "bio": "As Traffic Manager for Top Dollar Hub, Oleg brings vast experience of traffic management and long-term business and budget  planning.",
+          "image": "/images/team-oleg.png"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "seoTitle": "Contact",
+    "title": "Get in touch",
+    "text": "Are you just getting started with digital marketing and need some help setting up? Or maybe you're interested in full campaign management. Whatever you need, we're here to help you get on with business and leave the rest to us.",
+    "address": [
+      "Henge Barn",
+      "Pury Hill Business Park",
+      "Towcester, NN12 7LS",
+      "United Kingdom"
+    ],
+    "openingHours": [
+      { "days": "Mon - Fri", "open": "9:00 am", "close": "5:00 pm" },
+      { "days": "Sat - Sun", "open": "", "close": "" }
+    ],
+    "closedLabel": "Closed",
+    "formTitle": "Tell us your details and we'll get right back to you.",
+    "form": {
+      "name": "Name:",
+      "email": "Email:",
+      "phone": "Phone:",
+      "phoneHint": "Please enter a valid phone number",
+      "service": "Service Required:",
+      "services": [
+        "Campaign Optimisation Support",
+        "ROI Strategy Support",
+        "Tools for Optimisation",
+        "Full Account Management"
+      ],
+      "message": "Message:",
+      "button": "Send",
+      "sending": "Sending…",
+      "sent": "Thank you for contacting True Blue Digital Media.\nWe will get back to you as soon as possible.",
+      "error": "Oops, there was an error sending your message.\nPlease try again later."
+    }
+  },
+  "notFound": {
+    "seoTitle": "Page not found",
+    "title": "Sorry, we can't find that page",
+    "text": "The page you are looking for may have been moved or no longer exists.",
+    "button": "Back to home"
+  }
+}

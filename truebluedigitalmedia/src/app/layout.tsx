@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { Poppins } from "next/font/google";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
-import { site } from "@/lib/site";
+import { content } from "@/content";
+import { siteUrl } from "@/lib/site";
 import "./globals.css";
 
 const poppins = Poppins({
@@ -13,15 +14,15 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(site.url),
-  title: "Home",
+  metadataBase: new URL(siteUrl),
+  title: content.home.seoTitle,
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     url: "/",
-    images: ["/images/og-image.png"],
+    images: [content.site.shareImage],
   },
-  twitter: { card: "summary", images: ["/images/og-image.png"] },
+  twitter: { card: "summary", images: [content.site.shareImage] },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

@@ -1,5 +1,7 @@
 import Image from "next/image";
-import { registeredOffice, site } from "@/lib/site";
+import { content } from "@/content";
+
+const { site } = content;
 
 export default function Footer() {
   return (
@@ -7,7 +9,7 @@ export default function Footer() {
       <div className="mx-auto max-w-[960px] wide:max-w-[1200px] md:grid md:grid-cols-2">
         <div>
           <Image
-            src="/images/logo.png"
+            src={site.logo}
             alt={site.name}
             width={172}
             height={172}
@@ -16,8 +18,8 @@ export default function Footer() {
         </div>
         <div className="pt-5 md:pl-[3%] md:pt-[10px]">
           <address className="not-italic">
-            {registeredOffice.map((line) => (
-              <span key={line} className="block">
+            {site.footerAddress.map((line, i) => (
+              <span key={i} className="block">
                 {line}
               </span>
             ))}

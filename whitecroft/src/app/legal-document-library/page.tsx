@@ -3,32 +3,37 @@ import Link from "next/link";
 import DocumentList from "@/components/DocumentList";
 import PageBanner from "@/components/PageBanner";
 import { Heading, Rule } from "@/components/SectionHeading";
+import Rich from "@/components/Rich";
+import { content } from "@/content";
 import { pageMetadata } from "@/lib/metadata";
 
-export const metadata: Metadata = pageMetadata("/legal-document-library");
+const page = content.documentLibrary;
+
+export const metadata: Metadata = pageMetadata(
+  "/legal-document-library",
+  page.seoTitle,
+  page.seoDescription,
+);
 
 export default function DocumentLibrary() {
   return (
     <>
-      <PageBanner image="/images/banner-employment.jpg" />
+      <PageBanner image={page.banner} />
       <section className="py-[50px] md:px-10 md:py-20">
         <div className="mx-auto page-width px-[15px] md:px-[30px]">
           <Heading align="left" className="mb-2 md:mt-2">
-            Document Library
+            {page.title}
           </Heading>
           <Rule align="left" />
           <p className="mt-2 py-[2px] font-light max-md:mb-2 md:mt-[10px] md:text-lg">
-            Our document library is free for download. We try to keep the library up to date
-            and in line with current laws and regulations. Feel free to use the documents and
-            adapt as necessary to suit your needs.
+            <Rich text={page.intro} />
             <br />
             <br />
-            We always recommend obtaining legal advice before entering into any contractual
-            agreements. Feel free to sign up to our Newsletter{" "}
-            <Link href="/News" className="font-bold text-ink">
-              here
+            <Rich text={page.adviceBeforeLink} />{" "}
+            <Link href={page.adviceLinkHref} className="font-bold text-ink">
+              {page.adviceLinkLabel}
             </Link>{" "}
-            to get the most up to date legal news applicable to your business needs.
+            <Rich text={page.adviceAfterLink} />
           </p>
         </div>
       </section>

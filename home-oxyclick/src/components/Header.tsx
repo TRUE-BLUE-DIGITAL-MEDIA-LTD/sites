@@ -4,7 +4,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { navLinks, site } from "@/lib/site";
+import { content } from "@/content";
+
+const { site } = content;
+const navLinks = site.nav;
 
 export default function Header() {
   const pathname = usePathname();
@@ -44,8 +47,8 @@ export default function Header() {
       >
         <Link href="/" aria-label="Oxyclick home" className="shrink-0">
           <Image
-            src="/images/logo.webp"
-            alt="Oxyclick"
+            src={site.logo}
+            alt={site.name}
             width={640}
             height={206}
             priority
@@ -84,7 +87,7 @@ export default function Header() {
           rel="noopener noreferrer"
           className="hidden h-[47px] w-[155px] shrink-0 items-center justify-center rounded-full border-2 border-white font-poppins text-base text-white transition-colors duration-200 hover:border-brand lg:flex"
         >
-          Member Login
+          {site.memberLogin}
         </a>
 
         <button
@@ -146,7 +149,7 @@ export default function Header() {
             onClick={() => setOpen(false)}
             className="flex h-[50px] w-[200px] items-center justify-center rounded-full border-2 border-black font-poppins text-base text-black transition-colors duration-200 hover:border-brand"
           >
-            Contact us
+            {site.mobileContactButton}
           </Link>
         </nav>
       </div>

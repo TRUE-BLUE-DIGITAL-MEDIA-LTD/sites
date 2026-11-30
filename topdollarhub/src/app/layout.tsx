@@ -3,6 +3,7 @@ import { Poppins, Rubik, Source_Sans_3 } from "next/font/google";
 import Script from "next/script";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
+import { content } from "@/content";
 import { sharedOpenGraph, site } from "@/lib/site";
 import "./globals.css";
 
@@ -25,16 +26,16 @@ const sourceSans = Source_Sans_3({
   weight: ["700"],
 });
 
-const title = "The Best Affiliate Network for Top Dating & Gambling Offers";
+const title = content.home.seoTitle;
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title,
-  description: site.description,
+  description: content.site.description,
   openGraph: {
     ...sharedOpenGraph,
     title,
-    description: site.description,
+    description: content.site.description,
     url: site.url,
   },
 };

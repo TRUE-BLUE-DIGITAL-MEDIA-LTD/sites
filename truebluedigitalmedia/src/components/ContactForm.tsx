@@ -1,8 +1,11 @@
 "use client";
 
 import { useState } from "react";
+import Rich from "@/components/Rich";
+import { content } from "@/content";
 import { submitNetlifyForm } from "@/lib/netlify-form";
-import { services } from "@/lib/site";
+
+const { form } = content.contact;
 
 type Status = "idle" | "sending" | "sent" | "error";
 
@@ -30,9 +33,7 @@ export default function ContactForm() {
         role="status"
         className="animate-fade-in px-[14px] py-10 text-[15px] leading-[30px] text-black"
       >
-        Thank you for contacting True Blue Digital Media.
-        <br />
-        We will get back to you as soon as possible.
+        <Rich text={form.sent} />
       </p>
     );
   }
@@ -52,19 +53,19 @@ export default function ContactForm() {
 
       <div>
         <label htmlFor="contact-name" className={labelClass}>
-          Name:
+          {form.name}
         </label>
         <input id="contact-name" name="name" type="text" required className={`${fieldClass} h-[30px]`} />
       </div>
       <div className="mt-[23px]">
         <label htmlFor="contact-email" className={labelClass}>
-          Email:
+          {form.email}
         </label>
         <input id="contact-email" name="email" type="email" required className={`${fieldClass} h-[30px]`} />
       </div>
       <div className="mt-[23px]">
         <label htmlFor="contact-phone" className={labelClass}>
-          Phone:
+          {form.phone}
         </label>
         <input
           id="contact-phone"
@@ -72,13 +73,13 @@ export default function ContactForm() {
           type="tel"
           required
           pattern="[\d\s+,\-.\(\)]*\d[\d\s+,\-.\(\)]*"
-          title="Please enter a valid phone number"
+          title={form.phoneHint}
           className={`${fieldClass} h-[30px]`}
         />
       </div>
       <div className="mt-[23px]">
         <label htmlFor="contact-service" className={labelClass}>
-          Service Required:
+          {form.service}
         </label>
         <select
           id="contact-service"
@@ -88,14 +89,14 @@ export default function ContactForm() {
           className={`${fieldClass} h-[30px] appearance-none`}
         >
           <option value="" disabled hidden />
-          {services.map((s) => (
-            <option key={s}>{s}</option>
+          {form.services.map((s, i) => (
+            <option key={i}>{s}</option>
           ))}
         </select>
       </div>
       <div className="mt-[23px]">
         <label htmlFor="contact-message" className={labelClass}>
-          Message:
+          {form.message}
         </label>
         <textarea id="contact-message" name="message" className={`${fieldClass} h-[50px] py-[10px]`} />
       </div>
@@ -105,13 +106,11 @@ export default function ContactForm() {
         disabled={status === "sending"}
         className="mt-[53px] h-[49px] w-full cursor-pointer rounded-[50px] border-2 border-steel bg-white text-base text-brand transition-colors duration-200 hover:border-brand hover:bg-brand hover:text-white disabled:opacity-60 md:ml-px md:h-[55px] md:w-[200px]"
       >
-        {status === "sending" ? "Sending…" : "Send"}
+        {status === "sending" ? form.sending : form.button}
       </button>
       {status === "error" && (
         <p role="alert" className="mt-4 text-sm text-red-600">
-          Oops, there was an error sending your message.
-          <br />
-          Please try again later.
+          <Rich text={form.error} />
         </p>
       )}
     </form>

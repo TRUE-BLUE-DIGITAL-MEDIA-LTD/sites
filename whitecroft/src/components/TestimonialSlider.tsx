@@ -1,7 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { testimonials } from "@/lib/site";
+import { content } from "@/content";
+
+const testimonials = content.home.testimonials.items;
 
 const AUTOPLAY_MS = 7000;
 

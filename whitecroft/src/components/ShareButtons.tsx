@@ -14,9 +14,12 @@ import {
 export default function ShareButtons({
   url,
   title,
+  label,
 }: {
   url: string;
   title: string;
+  // Text of the single "Share" button shown on phones.
+  label: string;
 }) {
   const [revealed, setRevealed] = useState(false);
 
@@ -72,7 +75,7 @@ export default function ShareButtons({
         onClick={share}
         className="my-[10px] block h-[58px] w-full border-2 border-brand text-base text-brand transition-colors duration-200 hover:bg-brand hover:text-white md:hidden"
       >
-        Share
+        {label}
       </button>
       <ul className={`flex-wrap md:flex ${revealed ? "flex" : "hidden"}`}>
         {buttons.map((b) => (

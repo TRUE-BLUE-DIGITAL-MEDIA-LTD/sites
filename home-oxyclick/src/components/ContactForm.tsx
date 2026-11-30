@@ -2,7 +2,11 @@
 
 import { useState } from "react";
 import { submitNetlifyForm } from "@/lib/netlify-form";
-import { services } from "@/lib/site";
+import { content } from "@/content";
+import Rich from "./Rich";
+
+const { form } = content.contact;
+const messages = content.site.formMessages;
 
 type Status = "idle" | "sending" | "sent" | "error";
 
@@ -27,9 +31,7 @@ export default function ContactForm() {
   if (status === "sent") {
     return (
       <p role="status" className="animate-fade-in mt-10 font-poppins text-white">
-        Thank you for contacting us.
-        <br />
-        We will get back to you as soon as possible
+        <Rich text={messages.sent} />
       </p>
     );
   }
@@ -45,25 +47,25 @@ export default function ContactForm() {
 
       <div>
         <label htmlFor="contact-name" className={labelClass}>
-          Name:
+          {form.name}
         </label>
         <input id="contact-name" name="name" type="text" required className={`${fieldClass} h-[30px]`} />
       </div>
       <div className="mt-[23px]">
         <label htmlFor="contact-email" className={labelClass}>
-          Email:
+          {form.email}
         </label>
         <input id="contact-email" name="email" type="email" required className={`${fieldClass} h-[30px]`} />
       </div>
       <div className="mt-[23px]">
         <label htmlFor="contact-phone" className={labelClass}>
-          Phone:
+          {form.phone}
         </label>
         <input id="contact-phone" name="phone" type="tel" required className={`${fieldClass} h-[30px]`} />
       </div>
       <div className="mt-[23px]">
         <label htmlFor="contact-service" className={labelClass}>
-          Service Required:
+          {form.service}
         </label>
         <select
           id="contact-service"
@@ -72,14 +74,14 @@ export default function ContactForm() {
           className={`${fieldClass} h-[30px] [&>option]:text-black`}
         >
           <option value="" disabled hidden />
-          {services.map((s) => (
+          {form.services.map((s) => (
             <option key={s}>{s}</option>
           ))}
         </select>
       </div>
       <div className="mt-[23px]">
         <label htmlFor="contact-message" className={labelClass}>
-          Message:
+          {form.message}
         </label>
         <textarea id="contact-message" name="message" className={`${fieldClass} h-[50px] py-[10px]`} />
       </div>
@@ -89,13 +91,11 @@ export default function ContactForm() {
         disabled={status === "sending"}
         className="mt-[53px] h-[55px] w-[200px] rounded-full border-2 border-white bg-black font-poppins text-base text-white transition-colors duration-200 hover:border-brand hover:bg-brand disabled:opacity-60"
       >
-        {status === "sending" ? "Sending…" : "Send"}
+        {status === "sending" ? messages.sending : form.button}
       </button>
       {status === "error" && (
         <p role="alert" className="mt-4 font-poppins text-sm text-red-400">
-          Oops, there was an error sending your message.
-          <br />
-          Please try again later
+          <Rich text={messages.error} />
         </p>
       )}
     </form>

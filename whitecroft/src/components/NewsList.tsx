@@ -3,7 +3,10 @@
 import { useState } from "react";
 import { SearchIcon } from "@/components/Icons";
 import { PostCardLarge, PostCardSide } from "@/components/PostCard";
+import { content } from "@/content";
 import { posts } from "@/content/posts";
+
+const { news } = content;
 
 // The News page: the post list with a search box and a "recent posts" column.
 // Searching filters the main list by title and text.
@@ -27,7 +30,9 @@ export default function NewsList() {
           <PostCardLarge key={post.slug} post={post} />
         ))}
         {shown.length === 0 && (
-          <p role="status">No posts found for “{query.trim()}”.</p>
+          <p role="status">
+            {news.noResults} “{query.trim()}”.
+          </p>
         )}
       </div>
 
@@ -47,8 +52,8 @@ export default function NewsList() {
               setDraft(e.target.value);
               if (e.target.value === "") setQuery("");
             }}
-            placeholder="Search The Blog"
-            aria-label="Search The Blog"
+            placeholder={news.searchPlaceholder}
+            aria-label={news.searchPlaceholder}
             className="block h-[39px] w-full md:h-8 rounded-none border border-[#333333] bg-transparent pl-[15px] pr-[37px] text-sm text-body placeholder:text-body focus:outline focus:outline-1 focus:outline-brand [&::-webkit-search-cancel-button]:hidden"
           />
           <button

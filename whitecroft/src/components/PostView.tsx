@@ -2,8 +2,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { PostCardSmall } from "@/components/PostCard";
 import ShareButtons from "@/components/ShareButtons";
+import { content } from "@/content";
 import { posts, type Post } from "@/content/posts";
-import { site } from "@/lib/site";
+import { imageSize, site } from "@/lib/site";
+
+const { news } = content;
 
 // A news post: title, photo, text, older/newer links, share buttons and the
 // other posts.
@@ -32,8 +35,7 @@ export default function PostView({ post }: { post: Post }) {
             <Image
               src={post.image}
               alt=""
-              width={post.imageWidth}
-              height={post.imageHeight}
+              {...imageSize(post.image, { width: 1920, height: 1270 })}
               priority
               className="h-auto w-full"
             />
@@ -45,15 +47,19 @@ export default function PostView({ post }: { post: Post }) {
           </div>
 
           <nav aria-label="Posts" className="flex justify-between py-[15px] text-ink">
-            {older ? <Link href={`/${older.slug}`}>&lt; Older Post</Link> : <span />}
-            {newer && <Link href={`/${newer.slug}`}>Newer Post &gt;</Link>}
+            {older ? <Link href={`/${older.slug}`}>&lt; {news.olderPost}</Link> : <span />}
+            {newer && <Link href={`/${newer.slug}`}>{news.newerPost} &gt;</Link>}
           </nav>
         </div>
       </div>
 
       <div className="py-[15px] md:px-[200px]">
         <div className="mx-auto max-w-[1040px] px-[15px] md:px-[50px]">
-          <ShareButtons url={`${site.url}/${post.slug}`} title={post.title} />
+          <ShareButtons
+            url={`${site.url}/${post.slug}`}
+            title={post.title}
+            label={news.shareButton}
+          />
         </div>
       </div>
 

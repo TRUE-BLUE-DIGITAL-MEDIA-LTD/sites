@@ -1,7 +1,12 @@
 "use client";
 
 import { useState } from "react";
+import Rich from "@/components/Rich";
+import { content } from "@/content";
 import { submitNetlifyForm } from "@/lib/netlify-form";
+
+const messages = content.site.formMessages;
+const labels = content.home.newsletter;
 
 type Status = "idle" | "sending" | "sent" | "error";
 
@@ -25,9 +30,7 @@ export default function NewsletterForm() {
   if (status === "sent") {
     return (
       <p role="status" className="animate-fade-in mt-6 font-poppins text-white">
-        Thank you for contacting us.
-        <br />
-        We will get back to you as soon as possible
+        <Rich text={messages.sent} />
       </p>
     );
   }
@@ -44,7 +47,7 @@ export default function NewsletterForm() {
         <input
           type="text"
           name="first-name"
-          placeholder="First Name"
+          placeholder={labels.firstNamePlaceholder}
           aria-label="First Name"
           required
           className={inputClass}
@@ -52,7 +55,7 @@ export default function NewsletterForm() {
         <input
           type="email"
           name="email"
-          placeholder="Email"
+          placeholder={labels.emailPlaceholder}
           aria-label="Email"
           required
           className={inputClass}
@@ -63,13 +66,11 @@ export default function NewsletterForm() {
         disabled={status === "sending"}
         className="mt-[23px] block h-[47px] w-[263px] max-w-full rounded-full border-2 border-white font-poppins text-base text-white transition-colors duration-200 hover:border-brand disabled:opacity-60 lg:ml-[15px] lg:h-[49px] lg:w-[280px]"
       >
-        {status === "sending" ? "Sending…" : "Subscribe"}
+        {status === "sending" ? messages.sending : labels.button}
       </button>
       {status === "error" && (
         <p role="alert" className="mt-4 font-poppins text-sm text-red-400">
-          Oops, there was an error sending your message.
-          <br />
-          Please try again later
+          <Rich text={messages.error} />
         </p>
       )}
     </form>

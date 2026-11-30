@@ -1,7 +1,12 @@
 "use client";
 
 import { useState } from "react";
+import { content } from "@/content";
 import { submitNetlifyForm } from "@/lib/netlify-form";
+import Rich from "./Rich";
+
+const { newsletter } = content.home;
+const messages = content.site.formMessages;
 
 type Status = "idle" | "sending" | "sent" | "error";
 
@@ -25,9 +30,7 @@ export default function NewsletterForm() {
   if (status === "sent") {
     return (
       <p role="status" className="animate-fade-in mt-6 font-poppins text-white">
-        Thank you for contacting us.
-        <br />
-        We will get back to you as soon as possible
+        <Rich text={messages.sent} />
       </p>
     );
   }
@@ -44,16 +47,16 @@ export default function NewsletterForm() {
         <input
           type="text"
           name="first-name"
-          placeholder="First Name"
-          aria-label="First Name"
+          placeholder={newsletter.firstNamePlaceholder}
+          aria-label={newsletter.firstNamePlaceholder}
           required
           className={inputClass}
         />
         <input
           type="email"
           name="email"
-          placeholder="Email"
-          aria-label="Email"
+          placeholder={newsletter.emailPlaceholder}
+          aria-label={newsletter.emailPlaceholder}
           required
           className={inputClass}
         />
@@ -63,13 +66,11 @@ export default function NewsletterForm() {
         disabled={status === "sending"}
         className="mx-auto mt-[23px] block h-[49px] w-full max-w-[280px] rounded-full border-2 border-white font-poppins text-base text-white transition-colors duration-200 hover:border-brand hover:bg-brand disabled:opacity-60 lg:ml-[73px]"
       >
-        {status === "sending" ? "Sending…" : "Subscribe"}
+        {status === "sending" ? messages.sending : newsletter.button}
       </button>
       {status === "error" && (
         <p role="alert" className="mt-4 font-poppins text-sm text-red-400">
-          Oops, there was an error sending your message.
-          <br />
-          Please try again later
+          <Rich text={messages.error} />
         </p>
       )}
     </form>

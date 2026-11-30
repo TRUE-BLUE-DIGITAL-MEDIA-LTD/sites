@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
 import { LinkedinIcon, MailIcon } from "@/components/Icons";
 import { Heading, Rule } from "@/components/SectionHeading";
+import Rich from "@/components/Rich";
+import { content } from "@/content";
 import { site } from "@/lib/site";
 import { pageMetadata } from "@/lib/metadata";
 
-const title = "Contact Whitecroft - Legal Services";
-const description =
-  "Contact Whitecroft for legal services. Call +66-0822-355-977 or visit our office. By appointment only. Email tidarat@whitecroft.co.th";
+const page = content.contact;
+const { email, linkedinUrl } = content.site;
 
-export const metadata: Metadata = pageMetadata("/contact", title, description);
+export const metadata: Metadata = pageMetadata("/contact", page.seoTitle, page.seoDescription);
 
 const { lat, lng, zoom } = site.map;
 const mapEmbed = `https://maps.google.com/maps?q=${lat},${lng}&z=${zoom}&output=embed`;
@@ -35,13 +36,13 @@ export default function Contact() {
           href={mapLink}
           className="flex h-[60px] items-center justify-center border-2 border-brand text-base text-brand transition-colors duration-200 hover:bg-brand hover:text-white"
         >
-          Find Us
+          {page.findUsButton}
         </a>
       </div>
 
       <section className="pb-[10px] pt-[30px] md:px-[30px] md:pb-[50px] md:pt-20">
         <div className="mx-auto page-width px-[15px] md:px-0">
-          <Heading className="mb-2">Contact</Heading>
+          <Heading className="mb-2">{page.title}</Heading>
           <Rule />
         </div>
       </section>
@@ -49,29 +50,27 @@ export default function Contact() {
       <section className="bg-white pb-[30px] text-center text-slate md:px-[30px] md:pb-20">
         <div className="mx-auto grid page-width md:grid-cols-3">
           <div className="px-[15px] py-[10px] md:py-[2px] md:pl-0 md:pr-[4.5%]">
-            <p className="font-bold">Phone</p>
-            <p>+66-0822-355-977</p>
+            <p className="font-bold">{page.phoneLabel}</p>
+            <p>{page.phone}</p>
           </div>
           <div className="px-[15px] pb-[10px] pt-5 md:pb-[10px] md:pt-[2px] md:px-[2.25%]">
-            <p className="font-bold">Address</p>
+            <p className="font-bold">{page.addressLabel}</p>
             <p>
-              Moo 8, Muang,
-              <br />
-              Mukdahan, 40000
+              <Rich text={page.address} />
             </p>
-            <p className="mt-[22px]">By Appointment Only</p>
+            <p className="mt-[22px]">{page.addressNote}</p>
           </div>
           <div className="px-[15px] pt-[10px] md:py-[2px] md:pl-[4.5%] md:pr-0">
-            <p className="font-bold">Email</p>
+            <p className="font-bold">{page.emailLabel}</p>
             <p className="font-light">
-              <a href={`mailto:${site.email}`}>{site.email}</a>
+              <a href={`mailto:${email}`}>{email}</a>
             </p>
             <div className="mt-[34px] flex justify-center gap-1 md:mt-[38px] md:gap-[14px]">
-              <a href={`mailto:${site.email}`} aria-label="email" className={socialClass}>
+              <a href={`mailto:${email}`} aria-label="email" className={socialClass}>
                 <MailIcon className="h-[13px] w-[13px]" />
               </a>
               <a
-                href={site.linkedin}
+                href={linkedinUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="linkedin"

@@ -5,7 +5,10 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { ChevronUpIcon, PhoneIcon } from "@/components/icons";
-import { navLinks, site } from "@/lib/site";
+import { content } from "@/content";
+
+const { site } = content;
+const navLinks = site.nav;
 
 export default function Header() {
   const pathname = usePathname();
@@ -78,7 +81,7 @@ export default function Header() {
           }`}
         >
           <Image
-            src="/images/logo.png"
+            src={site.logo}
             alt={site.name}
             width={172}
             height={172}
@@ -96,8 +99,8 @@ export default function Header() {
           }`}
         >
           <ul className="flex gap-[15px] text-sm leading-7 tracking-[0.42px]">
-            {navLinks.map((link) => (
-              <li key={link.href}>
+            {navLinks.map((link, i) => (
+              <li key={i}>
                 <Link
                   href={link.href}
                   aria-current={isCurrent(link.href) ? "page" : undefined}
@@ -116,7 +119,7 @@ export default function Header() {
           href="/contact"
           className="absolute left-[calc(75vw+29px)] top-[25px] flex h-[55px] w-[212px] items-center justify-center rounded-[50px] border-2 border-navy bg-white text-base text-navy transition-colors duration-200 hover:border-brand hover:bg-brand hover:text-white"
         >
-          Contact us
+          {site.contactButton}
         </Link>
       </header>
 
@@ -158,7 +161,7 @@ export default function Header() {
           className="absolute left-1/2 top-[10px] -translate-x-1/2"
         >
           <Image
-            src="/images/logo.png"
+            src={site.logo}
             alt={site.name}
             width={172}
             height={172}
@@ -193,9 +196,9 @@ export default function Header() {
         }`}
       >
         <nav aria-label="Mobile" className="flex flex-col items-center px-[35px] pt-[57px]">
-          {navLinks.map((link) => (
+          {navLinks.map((link, i) => (
             <Link
-              key={link.href}
+              key={i}
               href={link.href}
               onClick={() => setOpen(false)}
               aria-current={isCurrent(link.href) ? "page" : undefined}
@@ -217,7 +220,7 @@ export default function Header() {
             onClick={() => setOpen(false)}
             className="mt-[38px] flex h-[51px] w-[255px] items-center justify-center rounded-[50px] border-2 border-black bg-white text-base text-black"
           >
-            Contact us
+            {site.contactButton}
           </Link>
         </nav>
       </div>

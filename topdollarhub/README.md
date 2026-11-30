@@ -7,7 +7,7 @@ npm run dev      # http://localhost:3000
 npm run build    # static site in ./out
 ```
 
-Nav links, the phone menu's "Follow us" links, testimonials, the numbers, the events and the contact form's service list live in `src/lib/site.ts`. The team is listed in `src/app/about/page.tsx` (phones show a separate list with their own photos). The Terms & Conditions text is in `src/content/policy.ts`. Images are in `public/images`.
+All text, images and lists are edited in the Oxyclick dashboard under **Site Content** (see the repo README). Their starting values are in `src/content/defaults.json`; images that ship with the site are in `public/images`.
 
 There are three layouts: phone (below 768px), tablet (768px to 1023px) and desktop.
 

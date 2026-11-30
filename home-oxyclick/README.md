@@ -18,4 +18,4 @@ Enable **Forms** in the Netlify dashboard so the newsletter and contact forms ar
 
 ## Editing content
 
-Nav links, testimonials, the numbers, the event/countdown and the contact form's service list live in `src/lib/site.ts`. Images are in `public/images`.
+All text, images and lists are edited in the Oxyclick dashboard under **Site Content** (see the repo README). Their starting values are in `src/content/defaults.json`; images that ship with the site are in `public/images`.

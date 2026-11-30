@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# editable content (written by scripts/content.mjs)
+/src/content/published.json
+/public/content-defaults.json

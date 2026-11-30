@@ -1,10 +1,13 @@
 import Link from "next/link";
+import { content } from "@/content";
 import type { Post } from "@/content/posts";
+
+const { news } = content;
 
 function Byline({ post }: { post: Post }) {
   return (
     <p className="mb-[15px] text-[12.8px] opacity-80">
-      By {post.author} • {post.date}
+      {news.byline} {post.author} • {post.date}
     </p>
   );
 }
@@ -39,7 +42,7 @@ export function PostCardLarge({ post }: { post: Post }) {
           {post.excerpt}
         </p>
         <p className="opacity-80">
-          <Link href={href}>Continue reading</Link>
+          <Link href={href}>{news.continueReading}</Link>
         </p>
       </div>
     </article>
@@ -58,7 +61,7 @@ export function PostCardSide({ post }: { post: Post }) {
         </h3>
         <Byline post={post} />
         <p className="opacity-80">
-          <Link href={href}>Continue reading</Link>
+          <Link href={href}>{news.continueReading}</Link>
         </p>
       </div>
     </article>

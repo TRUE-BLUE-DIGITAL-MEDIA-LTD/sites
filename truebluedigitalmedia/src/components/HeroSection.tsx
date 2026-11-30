@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { content } from "@/content";
 
 // Home hero. On desktop the photo is fixed to the viewport and drifts up
 // slowly as the page scrolls, as on the previous site.
@@ -39,7 +40,7 @@ export default function HeroSection({ children }: { children: React.ReactNode })
     <section
       ref={ref}
       className="hero-bg relative z-10 pt-[191px] md:h-[586px] md:px-10 md:pt-[356px]"
-      style={{ backgroundImage: "url(/images/hero.jpg)" }}
+      style={{ backgroundImage: `url(${content.home.hero.image})` }}
     >
       {children}
     </section>

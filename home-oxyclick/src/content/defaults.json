@@ -1,0 +1,139 @@
+{
+  "site": {
+    "name": "Oxyclick",
+    "description": "Oxyclick provides only the best tools for marketers. Get the best tools for your marketing campaigns only with Oxyclick",
+    "logo": "/images/logo.webp",
+    "signInUrl": "https://oxyclick.com/auth/sign-in",
+    "signUpUrl": "https://oxyclick.com/auth/sign-up",
+    "nav": [
+      { "label": "Home", "href": "/" },
+      { "label": "About", "href": "/about" },
+      { "label": "Contact", "href": "/contact" }
+    ],
+    "memberLogin": "Member Login",
+    "mobileContactButton": "Contact us",
+    "footer": {
+      "officeTitle": "Registered Office",
+      "address": [
+        "Unit 706, 7/F., Tower 2,",
+        "South Seas Centre,",
+        "75 Mody Road,",
+        "Tsimshatsui,",
+        "Hong Kong"
+      ],
+      "copyright": "Oxyclick Company Limited, All Rights Reserved.",
+      "legal": ["Cookies", "Privacy", "Code of Conduct", "Terms & Conditions."]
+    },
+    "formMessages": {
+      "sending": "Sending…",
+      "sent": "Thank you for contacting us.\nWe will get back to you as soon as possible",
+      "error": "Oops, there was an error sending your message.\nPlease try again later"
+    }
+  },
+  "home": {
+    "seoTitle": "The Landing Page Builder for Marketers",
+    "hero": {
+      "title": "Convert *more*\nwith high-performing landing pages.",
+      "button": "Start Building"
+    },
+    "intro": {
+      "title": "Together, We *Scale*!",
+      "paragraphs": [
+        "**Oxyclick** has revolutionized how businesses convert traffic, transforming billions of visitors into leads, sales, and signups.",
+        "Our comprehensive platform equips you with an array of tools, templates, and resources to craft highly effective campaigns and fine-tune them for maximum impact from all perspectives."
+      ]
+    },
+    "testimonials": {
+      "title": "WHAT PEOPLE *SAY* ABOUT US",
+      "items": [
+        {
+          "quote": "“Working with Oxyclick has been seamless experience for me - thanks to the exceptional support from their AMs”",
+          "author": "YamiLeads"
+        },
+        {
+          "quote": "“Always a pleasure to work with. We could always find ways to grow together.”",
+          "author": "Olya"
+        },
+        {
+          "quote": "“Lovely partnership! Quick communication, transparent, friendly, effective and dedicated all in one!”",
+          "author": "REBLL"
+        }
+      ]
+    },
+    "numbers": {
+      "title": "THE *NUMBERS*",
+      "items": [
+        { "value": "5,000+", "label": "LANDERS BUILT" },
+        { "value": "100+", "label": "TOP OFFERS" },
+        { "value": "1000+", "label": "PARTNERS" },
+        { "value": "30+", "label": "COUNTRIES" }
+      ]
+    },
+    "meet": {
+      "title": "*Meet* us",
+      "paragraphs": [
+        "We often join industry events to meet existing and new partners.",
+        "Drop by and say Hello!"
+      ]
+    },
+    "events": {
+      "heading": "Proud *ATTENDEES*",
+      "items": [
+        {
+          "name": "TES 2025",
+          "city": "Sevilla",
+          "country": "Spain",
+          "dates": "9 - 12 March, 2025",
+          "countdownTo": "2025-03-19T00:00:00+01:00",
+          "background": "/images/events-bg.jpg"
+        }
+      ]
+    },
+    "newsletter": {
+      "title": "DON'T MISS A THING",
+      "text": "We'll send you all good stuff!",
+      "firstNamePlaceholder": "First Name",
+      "emailPlaceholder": "Email",
+      "button": "Subscribe"
+    }
+  },
+  "about": {
+    "seoTitle": "About Oxyclick",
+    "title": "WE'RE OXYCLICK : YOUR\n*GROWTH* PARTNER",
+    "paragraphs": [
+      "Oxyclick is a leading platform designed to help businesses create high-converting landing pages, pop-ups, and sticky bars without the need for coding.",
+      "It provides a user-friendly drag-and-drop builder, customizable templates, and A/B testing capabilities to optimize marketing campaigns and improve conversion rates.",
+      "The platform is widely used by marketers and businesses to quickly launch and test landing pages, making it easier to capture leads and drive sales.",
+      "Additionally, Oxyclick integrates with various marketing tools and platforms, enhancing its functionality and providing a seamless user experience."
+    ],
+    "teamTitle": "*Meet* The Team",
+    "team": [
+      { "name": "Will", "role": "CEO", "image": "/images/team-will.jpg" },
+      { "name": "Team", "role": "Developer", "image": "/images/team-developer.png" }
+    ]
+  },
+  "contact": {
+    "seoTitle": "Contact Us Now",
+    "title": "GET *IN TOUCH*",
+    "paragraphs": [
+      "Are you just getting started with digital marketing and need some help setting up?",
+      "Or maybe you're interested in full campaign management.",
+      "Whatever you need, we're here to help you get on with business and leave the rest to us."
+    ],
+    "formTitle": "LET'S *TALK*",
+    "form": {
+      "name": "Name:",
+      "email": "Email:",
+      "phone": "Phone:",
+      "service": "Service Required:",
+      "services": [
+        "Campaign Optimisation Support",
+        "ROI Strategy Support",
+        "Tools for Optimisation",
+        "Full Account Management"
+      ],
+      "message": "Message:",
+      "button": "Send"
+    }
+  }
+}

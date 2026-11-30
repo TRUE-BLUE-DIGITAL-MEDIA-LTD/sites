@@ -1,4 +1,6 @@
-import { documents } from "@/lib/site";
+import { content } from "@/content";
+
+const { documents } = content.documentLibrary;
 
 // The downloadable documents, shown on the Document Library and About pages.
 export default function DocumentList() {

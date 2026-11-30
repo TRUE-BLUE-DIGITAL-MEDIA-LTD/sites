@@ -2,8 +2,11 @@ import type { Metadata } from "next";
 import { Poppins, Rubik, Source_Sans_3 } from "next/font/google";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
-import { site } from "@/lib/site";
+import { content } from "@/content";
+import { siteUrl } from "@/lib/site";
 import "./globals.css";
+
+const { site, home } = content;
 
 const poppins = Poppins({
   variable: "--font-poppins",
@@ -25,14 +28,14 @@ const sourceSans = Source_Sans_3({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(site.url),
-  title: "The Landing Page Builder for Marketers",
+  metadataBase: new URL(siteUrl),
+  title: home.seoTitle,
   description: site.description,
   openGraph: {
     type: "website",
-    title: "The Landing Page Builder for Marketers",
+    title: home.seoTitle,
     description: site.description,
-    url: site.url,
+    url: siteUrl,
   },
 };
 

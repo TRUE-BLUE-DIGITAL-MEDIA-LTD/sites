@@ -1,12 +1,15 @@
 import type { Metadata } from "next";
 import ContactForm from "@/components/ContactForm";
 import { ClockIcon, CursorIcon, PhoneIcon, PinIcon } from "@/components/icons";
-import { contactAddress, openingHours, site } from "@/lib/site";
+import Rich from "@/components/Rich";
+import { content } from "@/content";
+
+const { contact, site } = content;
 
 export const metadata: Metadata = {
-  title: "Contact",
+  title: contact.seoTitle,
   alternates: { canonical: "/contact" },
-  openGraph: { type: "website", url: "/contact", images: ["/images/og-image.png"] },
+  openGraph: { type: "website", url: "/contact", images: [site.shareImage] },
 };
 
 const rowClass =
@@ -26,13 +29,11 @@ export default function Contact() {
       <div className="mx-auto grid max-w-[960px] wide:max-w-[1200px] gap-[26px] md:grid-cols-2 md:gap-0">
         <div className="text-[15px] font-light leading-[30px] text-black">
           <h1 className="mx-auto max-w-[328px] pl-[71px] text-2xl font-bold leading-9 text-brand md:mx-0 md:mt-[2px] md:max-w-none">
-            &nbsp;&nbsp;&nbsp;Get in touch
+            {"\u00a0\u00a0\u00a0"}
+            <Rich text={contact.title} />
           </h1>
           <p className="mx-auto mt-[11px] max-w-[328px] md:mx-0 md:max-w-[461px] md:pr-[11px] desk:max-w-[450px] desk:pr-0">
-            Are you just getting started with digital marketing and need some
-            help setting up? Or maybe you&apos;re interested in full campaign
-            management. Whatever you need, we&apos;re here to help you get on
-            with business and leave the rest to us.
+            <Rich text={contact.text} />
           </p>
 
           <div className="mt-[26px] md:mt-[21px]">
@@ -57,8 +58,8 @@ export default function Contact() {
                 <PinIcon />
               </IconBadge>
               <address className="not-italic md:pt-[21px]">
-                {contactAddress.map((line, i) => (
-                  <span key={line} className={`block ${i === 0 ? "font-normal" : ""}`}>
+                {contact.address.map((line, i) => (
+                  <span key={i} className={`block ${i === 0 ? "font-normal" : ""}`}>
                     {line}
                   </span>
                 ))}
@@ -69,8 +70,8 @@ export default function Contact() {
                 <ClockIcon />
               </IconBadge>
               <dl className="grid w-full grid-cols-[41.1%_1fr] gap-y-[10px] text-left md:w-auto md:grid-cols-[101px_146px]">
-                {openingHours.map((row) => (
-                  <div key={row.days} className="contents">
+                {contact.openingHours.map((row, i) => (
+                  <div key={i} className="contents">
                     <dt>{row.days}</dt>
                     <dd>
                       {row.open ? (
@@ -78,7 +79,7 @@ export default function Contact() {
                           <span>{row.open}</span> - <span>{row.close}</span>
                         </>
                       ) : (
-                        "Closed"
+                        contact.closedLabel
                       )}
                     </dd>
                   </div>
@@ -91,7 +92,7 @@ export default function Contact() {
         <div id="ContactForm" className="md:pl-[3%]">
           <hr className="border-t-[5px] border-brand md:mt-[10px]" />
           <h2 className="mt-11 text-2xl font-bold leading-9 text-brand md:mt-[78px]">
-            Tell us your details and we&apos;ll get right back to you.
+            <Rich text={contact.formTitle} />
           </h2>
           <div className="mt-5 md:mt-[29px]">
             <ContactForm />
