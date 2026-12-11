@@ -144,6 +144,15 @@ export default function Header() {
               {link.label}
             </Link>
           ))}
+          <a
+            href={site.signInUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => setOpen(false)}
+            className="flex h-[50px] w-[200px] items-center justify-center rounded-full border-2 border-black bg-black font-poppins text-base text-white transition-colors duration-200 hover:border-brand"
+          >
+            {site.memberLogin}
+          </a>
           <Link
             href="/contact"
             onClick={() => setOpen(false)}
